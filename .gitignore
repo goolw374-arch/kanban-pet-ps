@@ -1,0 +1,29 @@
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 自检产物（_shot_clean.png 是 README 用图，需保留）
+ui-selftest.png
+char-selftest.png
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*.bak-*
+
+# 存档不入库（在 %APPDATA%\ShilvKanban）
+pet-garden.json
+position.txt
+
+# 调试残留：下划线开头的临时脚本/截图/日志默认忽略，只保留正式辅助脚本
+_*
+!_parse.ps1
+!_find_pet.ps1
+!_shot_pet.ps1
+!_shot_clean.png
+!_click_pet.ps1
+!_uia.ps1
+!_uia_click.ps1
+!_reset_save.ps1
